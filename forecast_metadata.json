@@ -1,12 +1,12 @@
 {
-  "run_date": "2026-12-01T17:21:21.565273",
-  "data_end_date": "2026-10",
-  "forecast_start_date": "2026-11",
-  "h6_end_date": "2027-04",
-  "h12_end_date": "2027-10",
+  "run_date": "2026-12-24T07:17:01.632223",
+  "data_end_date": "2026-11",
+  "forecast_start_date": "2026-12",
+  "h6_end_date": "2027-05",
+  "h12_end_date": "2027-11",
   "training_window_months": 10,
   "historical_start_date": "1989-01",
-  "historical_end_date": "2026-10",
-  "total_historical_months": 454,
+  "historical_end_date": "2026-11",
+  "total_historical_months": 455,
   "parallelization": "Matrix strategy with 4 chunks per horizon"
 }
